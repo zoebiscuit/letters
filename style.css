@@ -1,6 +1,32 @@
+@font-face {
+    font-family: "providence-sans";
+    src: url("fonts/Providence\ Sans\ Bold.otf");
+}
+
+h1 {
+    font-family:'providence-sans','Courier New', Courier, monospace;
+    color: #51372b;
+    font-size: 2.5rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    font-family:'providence-sans','Courier New', Courier, monospace;
+    color: #251710;
+    font-size: 1.5rem;
+}
+
+.poem {
+    width: 50vw;
+    margin-bottom: 10em;
+}
+
 body {
     background-color: #efebe2;
-    margin: 1em;
+    margin: 2em;
 }
 
 img {
@@ -33,12 +59,62 @@ section {
 
 }
 
+.bottom-line{
+    margin-top: -7em;
+    position: relative;
+    z-index: 10;
+}
+
+.bottom-line img{
+    width:70vw;
+}
+
 section img {
     height: 25vw;
+    width:auto;
     scale: 1;
     filter: drop-shadow(2px 2px 2px gray);
+
+    transition: transform 0.3s ease-in-out;
 }
 
 section img:hover {
-    scale: 1.025;
+    transform: scale(1.025);
+}
+
+.desc {
+    text-align: right;
+    width: 70vw;
+    margin-left: auto;
+}
+
+.card{
+    text-align: right;
+}
+
+footer {
+    display: flex;
+}
+
+footer :last-child{
+    margin-left: auto;
+}
+
+.poem {
+    margin-top:5em;
+    margin-left: 15em;
+    background-color: #f4f0e7;
+    border-radius: 2em;
+    height:auto;
+    filter: drop-shadow(8px 7px 5px gray);
+    padding: 2em;
+}
+
+.poem img{
+    filter: drop-shadow(1px 1px 4px gray);
+    margin-bottom: -10em;
+    margin-left: 30em;
+    position: relative;
+    z-index: 10;
+    width: 20em;
 }
