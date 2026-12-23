@@ -11,6 +11,6 @@ warning: im not good at writing. don't expect shakespeare level anything. i just
 <img width="875" alt="Screenshot 2026-12-23 at 5 04 10 PM" src="https://github.com/user-attachments/assets/731f4449-5101-4538-9287-9b637e781de4" />
 <img width="875" alt="Screenshot 2026-12-23 at 5 05 07 PM" src="https://github.com/user-attachments/assets/7a95e5de-5e89-4e7f-8896-0e5032c67af2" />
 
-##credits
+## credits
 
 me, myself, and i as always
