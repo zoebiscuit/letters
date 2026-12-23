@@ -117,4 +117,25 @@ footer :last-child{
     position: relative;
     z-index: 10;
     width: 20em;
+
+    transition: transform 0.3s ease-in-out;
+}
+
+.poem img:hover {
+    transform: scale(1.01);
+}
+
+.return img {
+    width: 10em;
+    position: relative;
+    z-index: 10;
+    margin-bottom: -10em;
+    margin-left: 10em;
+    filter: drop-shadow(1px 1px 1px gray);
+     transition: transform 0.3s ease-in-out;
+
+}
+
+.return img:hover {
+    transform: scale(1.01);
 }
